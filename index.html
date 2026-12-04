@@ -1,0 +1,223 @@
+<!-- 
+	Mayterial Me Swift (v1.0)
+	Created by Maylan @ frizzy-cmd on GitHub
+
+	Licensed under the Apache License, Version 2.0 (the "License");
+	you may not use this file except in compliance with the License.
+	You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0
+
+	Keep this header and attribution intact when copying or modifying. 
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Mayterial Me Swift (v1.0) [Preview]</title>
+	<link rel="icon" type="image/png" href="https://pfp.teaa.workers.dev">
+ 
+	<!-- MMS prerequisites start -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+	<link id="themeSheet" rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+	<main class="wrap">
+		<header class="top-bar">
+			<h1>Mayterial Me Swift</h1>
+			<p class="lead">This is a preview of <a href="https://github.com/frizzy-cmd/mayterial-me" target="_blank" rel="noopener noreferrer">Mayterial Me Swift</a>!</p>
+			<div class="controls" aria-label="Style controls">
+				<button type="button" id="contrastBtn">Toggle contrast</button>
+				<button type="button" id="invertBtn">Toggle inverted</button>
+				<button type="button" id="widthBtn">Toggle width</button>
+				<button type="button" id="compactBtn">Toggle compact</button>
+				<button type="button" id="copyCssBtn">Copy vars</button>
+				<button type="button" id="resetBtn">Reset</button>
+			</div>
+		</header>
+
+		<section class="panel" aria-label="Typography tuning">
+			<h2>Type &amp; Spacing</h2>
+			<div class="sliders">
+				<label>
+					<span>Font size: <strong id="sizeVal">18px</strong></span>
+					<input type="range" id="sizeRange" min="14" max="24" step="1" value="18">
+				</label>
+				<label>
+					<span>Line height: <strong id="lhVal">1.65</strong></span>
+					<input type="range" id="lhRange" min="1.2" max="2.1" step="0.05" value="1.65">
+				</label>
+			</div>
+		</section>
+
+		<section class="sample" aria-label="Button and input states">
+			<h2>Buttons &amp; Inputs</h2>
+			<div class="controls" style="margin-top: 0;">
+				<button type="button" class="primary">Primary</button>
+				<button type="button">Default</button>
+				<button type="button" class="danger">Danger</button>
+				<button type="button" disabled>Disabled</button>
+				<button type="button" class="primary" id="openModalBtn">Open modal</button>
+			</div>
+
+			<div class="grid">
+				<div class="field">
+					<label for="sampleInput">Text input</label>
+					<input type="text" id="sampleInput" class="text-input" placeholder="Type sample text..">
+					<span class="field-hint">This is a field hint!</span>
+				</div>
+				<div class="field">
+					<label for="errorInput">Error state input</label>
+					<input type="text" id="errorInput" class="text-input is-error" value="bad value">
+					<span class="field-error">This is a field error.</span>
+				</div>
+				<div class="field">
+					<label for="sampleSelect">Preset</label>
+					<select id="sampleSelect" class="select-input">
+						<option value="default">Default</option>
+						<option value="reading">Reading</option>
+						<option value="dense">Dense</option>
+					</select>
+					<span class="field-hint">Lorem ipsum</span>
+				</div>
+				<div class="field">
+					<label for="disabledInput">Disabled input</label>
+					<input type="text" id="disabledInput" class="text-input" value="Locked :[" disabled>
+				</div>
+			</div>
+
+			<div class="check-row">
+				<label class="check-item"><input type="checkbox" checked> Option A</label>
+				<label class="check-item"><input type="checkbox"> Option B</label>
+			</div>
+		</section>
+
+		<section class="sample" aria-label="Interactive tabs">
+			<h2>Interactive Tabs</h2>
+			<div class="tablist" role="tablist">
+				<button type="button" class="tab-btn" role="tab" aria-selected="true" data-tab="tab-overview">Overview</button>
+				<button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-tokens">Tokens</button>
+				<button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-notes">Notes</button>
+			</div>
+
+			<div class="tabpanel" id="tab-overview" role="tabpanel">
+				<p>Tabs keep related views clean without cluttering the page with extra sections! Pretty neat, eh?</p>
+				<span class="badge ok">Interactive</span>
+			</div>
+
+			<div class="tabpanel" id="tab-tokens" role="tabpanel" hidden>
+				<p>Both <code>styles.css</code> and <code>styles-charcoal.css</code> is exactly the same, nothing to worry about. Just the colours that are different!</p>
+				<span class="badge warn">Synced</span>
+			</div>
+
+			<div class="tabpanel" id="tab-notes" role="tabpanel" hidden>
+				<p>Mayterial Me Swift</p>
+			</div>
+		</section>
+
+		<section class="sample" aria-label="Cards and table">
+			<h2>Cards &amp; Table</h2>
+			<div class="grid">
+				<div class="card">
+					<span class="badge ok">Great information</span>
+					<h3>About this card</h3>
+					<p>Simple surface card using <code>--surface-2</code> and <code>--border</code>!</p>
+				</div>
+				<div class="card">
+					<span class="badge warn">Information</span>
+					<h3>About this card</h3>
+					<p>Good for side-by-side notes or small stats and others</p>
+				</div>
+			</div>
+
+			<div class="notice">
+				<strong>Note:</strong> Keep components plain and predictable so they work across small and large screens!
+			</div>
+			<div class="notice">
+				<strong>Note:</strong> Another note because it looks cool
+			</div>
+
+			<div class="table-wrap">
+				<table>
+					<thead>
+						<tr>
+							<th>Token</th>
+							<th>Role</th>
+							<th>Status</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td><code>--bg</code></td>
+							<td>Main backdrop</td>
+							<td><span class="badge ok">Active</span></td>
+						</tr>
+						<tr>
+							<td><code>--surface</code></td>
+							<td>Panels and bars</td>
+							<td><span class="badge ok">Active</span></td>
+						</tr>
+						<tr>
+							<td><code>--bad</code></td>
+							<td>Errors and danger states</td>
+							<td><span class="badge ok">Active</span></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+		</section>
+
+		<section class="sample" aria-label="Sample content">
+			<h2>Sample Content</h2>
+			<p>Uuuu, this looks good! Look at this cool <a href="https://github.com/frizzy-cmd" target="_blank" rel="noopener noreferrer">link!</a> Pretty cool :P</p>
+			<p>Another cool <a href="#visited-demo" id="visitedLink">link</a>.</p>
+			<p class="ant-text">SO SMALL!!</p>
+
+			<blockquote>
+				"This would go hard as a quote." -Maylan, 2026
+			</blockquote>
+
+			<pre id="cssReadout"></pre>
+		</section>
+
+		<section class="sample" aria-label="Play some tunes">
+			<h2>Play Some Tunes</h2>
+			<p>Jammin' out here!</p>
+			<div class="controls" style="margin-top: 0;">
+				<button type="button" id="play-song-btn">Play dat song!</button>
+			</div>
+
+			<div class="notice">
+				<strong>Song:</strong> safe room - nicopatty
+			</div>
+		</section>
+
+
+
+		<footer class="foot">
+			<span>Mayterial Me Swift (v1.0)</span>
+			<label class="foot-theme">
+				<span>Theme:</span>
+				<select id="themeSelect">
+					<option value="css/styles.css">Dark Slate (Default)</option>
+					<option value="css/styles-charcoal.css">Lighter Charcoal</option>
+				</select>
+			</label>
+		</footer>
+	</main>
+
+	<dialog class="modal" id="demoModal">
+		<h3>Message</h3>
+		<p>This is a dialogue. It's pretty cool right?</p>
+		<div class="modal-actions">
+			<button type="button" id="closeModalBtn">Close</button>
+			<button type="button" class="primary" id="confirmModalBtn">Done</button>
+		</div>
+	</dialog>
+
+	<script src="js/script.js"></script>
+	<script src="js/song.js"></script>
+</body>
+</html>
